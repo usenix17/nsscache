@@ -216,7 +216,7 @@ The nsscache files are populated by periodic sync from the HTTP service:
 
 ```
 ┌─────────────────┐     ┌───────────────────┐     ┌──────────────┐
-│  nsscache cron  │────▶│ nsscache.starnix  │────▶│   FreeIPA    │
+│  nsscache cron  │───▶│ nsscache.starnix  │───▶│   FreeIPA    │
 │  (every 10 min) │     │   .net (HTTP)     │     │    (LDAP)    │
 └─────────────────┘     └───────────────────┘     └──────────────┘
 ```
